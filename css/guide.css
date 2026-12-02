@@ -1,0 +1,490 @@
+/* Page 1 styles — scoped to avoid affecting the Check-in page. */
+.guide-page {
+    --guide-text: var(--brown);
+    --guide-secondary: var(--brown);
+    --guide-muted: var(--blue);
+    --guide-placeholder: var(--grey);
+    --guide-border: var(--brown);
+    margin: 0;
+    background: var(--cream);
+    color: var(--guide-text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.guide-page *,
+.guide-page *::before,
+.guide-page *::after {
+    box-sizing: border-box;
+}
+
+.guide-page h1,
+.guide-page h2,
+.guide-page h3,
+.guide-page p,
+.guide-page figure {
+    margin: 0;
+}
+
+.guide-page h1 {
+    font-size: clamp(36px, 5.2vw, 76px);
+    line-height: 1.08;
+    letter-spacing: -.035em;
+}
+
+.guide-page h2 {
+    font-size: clamp(25px, 3vw, 42px);
+    line-height: 1.18;
+    letter-spacing: -.025em;
+}
+
+.guide-page h3 {
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.guide-page p {
+    color: var(--guide-secondary);
+}
+
+.guide-page a {
+    color: inherit;
+}
+
+.guide-page [hidden] {
+    display: none !important;
+}
+
+.guide-page :focus-visible {
+    outline: 2px solid var(--brown);
+    outline-offset: 2px;
+}
+
+/* Layout */
+.guide-container {
+    width: calc(100% - 2 * clamp(20px, 5.55vw, 80px));
+    max-width: 1280px;
+    margin-inline: auto;
+}
+
+/* Header and navigation */
+.guide-header {
+    border-bottom: 1px solid var(--beige);
+}
+
+.guide-header-inner,
+.guide-footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.guide-header-inner {
+    min-height: 88px;
+}
+
+.guide-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 160px;
+    min-height: 48px;
+    border-radius: 12px;
+    background: var(--guide-placeholder);
+    text-decoration: none;
+    font-size: 12px;
+    color: var(--guide-secondary);
+}
+
+.guide-nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.guide-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.guide-nav a:hover {
+    text-decoration: underline;
+}
+
+.guide-section {
+    padding-block: clamp(56px, 6.7vw, 96px);
+}
+
+.guide-muted {
+    background: var(--guide-muted);
+}
+
+.guide-split {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 8%;
+}
+
+/* Hero and media */
+.guide-hero-copy {
+    display: grid;
+    gap: 22px;
+    justify-items: start;
+}
+
+.guide-page .guide-tagline {
+    font-size: clamp(20px, 2vw, 27px);
+    font-weight: 600;
+}
+
+.guide-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 48px;
+    padding: 12px 28px;
+    border-radius: 999px;
+    background: var(--brown);
+    color: var(--cream) !important;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.guide-button:hover {
+    background: var(--blue);
+    color: var(--brown) !important;
+    box-shadow: inset 0 0 0 1px var(--brown);
+}
+
+.guide-placeholder {
+    display: grid;
+    place-items: center;
+    background: var(--guide-placeholder);
+    color: var(--guide-secondary);
+    font-size: 12px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.guide-hero-image {
+    aspect-ratio: 1.37;
+}
+
+.guide-video-frame {
+    aspect-ratio: 16 / 9;
+}
+
+.guide-video video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+}
+
+.guide-video figcaption {
+    margin-top: 10px;
+    color: var(--guide-secondary);
+    font-size: 13px;
+}
+
+.guide-page .guide-eyebrow {
+    margin-bottom: 16px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.guide-page h2 + p {
+    margin-top: 16px;
+}
+
+.guide-page .guide-intro {
+    margin-top: 14px;
+}
+
+/* Daily Light Kit */
+.guide-kit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 38px;
+}
+
+.guide-kit-card,
+.guide-activity-card {
+    background: var(--cream);
+    border: 1px solid var(--guide-border);
+    border-radius: 20px;
+}
+
+.guide-kit-card {
+    padding: 28px;
+}
+
+.guide-icon-placeholder {
+    display: block;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--blue);
+    margin-bottom: 16px;
+}
+
+.guide-kit-card p,
+.guide-activity-card p,
+.guide-resources p {
+    margin-top: 8px;
+    font-size: 15px;
+    line-height: 1.45;
+}
+
+/* Activity filters */
+.guide-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-block: 36px;
+}
+
+.guide-filters button {
+    min-height: 44px;
+    padding: 8px 22px;
+    background: var(--cream);
+    color: var(--brown);
+    border: 1px solid var(--brown);
+    border-radius: 999px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Hover state */
+.guide-filters button:hover {
+    background: var(--beige);
+}
+
+/* Selected state */
+.guide-filters button[aria-pressed="true"] {
+    color: var(--cream);
+    background: var(--brown);
+}
+
+/* Activity cards */
+.guide-activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 36px 24px;
+    margin-top: 36px;
+}
+
+.guide-activity-card {
+    overflow: hidden;
+}
+
+.guide-activity-image {
+    aspect-ratio: 2 / 1;
+    border-radius: 0;
+}
+
+.guide-activity-copy {
+    padding: 22px 24px;
+}
+
+.guide-category {
+    display: inline-block;
+    border-radius: 999px;
+    background: var(--beige);
+    padding: 3px 10px;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+/* Resources */
+.guide-resources {
+    list-style: none;
+    padding: 0;
+    margin: 44px 0 0;
+}
+
+.guide-resources li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding-block: 22px;
+    border-bottom: 1px solid var(--guide-border);
+}
+
+.guide-pending {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--brown);
+    white-space: nowrap;
+}
+
+.guide-pending span {
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* Footer */
+.guide-footer {
+    background: var(--beige);
+    padding-block: 48px;
+}
+
+.guide-footer-logo {
+    min-height: 108px;
+    width: 180px;
+}
+
+.guide-footer p {
+    font-size: 13px;
+}
+
+/* Screen reader and skip link */
+.guide-sr-only, .guide-page .skip-link:not(:focus) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+.guide-page .skip-link:focus {
+    position: absolute;
+    z-index: 10;
+    top: 8px;
+    left: 8px;
+    padding: 12px;
+    background: var(--cream);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .guide-kit-grid,
+    .guide-activity-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .guide-footer-inner {
+        flex-wrap: wrap;
+    }
+
+}
+
+/* Mobile: image first in hero, single-column cards. */
+@media (max-width: 600px) {
+    .guide-header-inner {
+        min-height: 64px;
+        gap: 12px;
+    }
+
+    .guide-logo {
+        width: 110px;
+        min-height: 36px;
+        font-size: 10px;
+    }
+
+    .guide-nav {
+        gap: 18px;
+    }
+
+    .guide-nav a {
+        font-size: 14px;
+    }
+
+    .guide-section {
+        padding-block: 56px;
+    }
+
+    .guide-hero {
+        padding-top: 32px;
+    }
+
+    .guide-split {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .guide-hero-image {
+        grid-row: 1;
+        aspect-ratio: 1.48;
+    }
+
+    .guide-hero-copy {
+        gap: 14px;
+    }
+
+    .guide-cta {
+        width: 100%;
+    }
+
+    .guide-kit-grid,
+    .guide-activity-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin-top: 24px;
+    }
+
+    .guide-kit-card {
+        padding: 24px;
+    }
+
+    .guide-activity-image {
+        aspect-ratio: 1.72;
+    }
+
+    .guide-activity-copy {
+        padding: 20px;
+    }
+
+    .guide-filters {
+        margin-block: 22px;
+        gap: 8px;
+    }
+
+    .guide-filters button {
+        padding-inline: 16px;
+    }
+
+    .guide-resources {
+        margin-top: 24px;
+    }
+
+    .guide-resources li {
+        gap: 10px;
+    }
+
+    .guide-resources h3 {
+        font-size: 17px;
+    }
+
+    .guide-resources p {
+        font-size: 13px;
+    }
+
+    .guide-footer-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .guide-footer-logo {
+        width: 140px;
+        min-height: 72px;
+    }
+
+}

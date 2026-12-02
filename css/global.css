@@ -1,5 +1,13 @@
-/* Global styles */
+/* Grey Season - Shared Color Palette */
+:root {
+    --cream: #fcf6e8;
+    --blue: #b8d4f3;
+    --brown: #332b22;
+    --grey: #d6d9d8;
+    --beige: #e3ddc3;
+}
 
+/* Global styles */
 *,
 *::before,
 *::after {
@@ -9,7 +17,9 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    line-height: 1.6;
+    line-height: 1.5;
+    color: var(--brown);
+    background: var(--cream);
 }
 
 img {
@@ -17,7 +27,13 @@ img {
     height: auto;
 }
 
+button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
 :focus-visible {
-    outline: 2px solid currentColor;
+    outline: 3px solid var(--brown);
     outline-offset: 4px;
 }
