@@ -1,10 +1,5 @@
 /* Variables and base styles */
 .check-in {
-    --cream: #fcf6e8;
-    --blue: #b8d4f3;
-    --brown: #332b22;
-    --grey: #d6d9d8;
-    --beige: #e3ddc3;
     color: var(--brown);
     background: var(--cream);
     line-height: 1.5;
@@ -13,11 +8,11 @@
     margin: 0;
 }
 .check-in h1 {
-    font-size: clamp(2.25rem, 4.5vw, 4rem);
+    font-size: clamp(2.25rem, 4.5vw, 4.5rem);
     line-height: 1.1;
 }
 .check-in h2 {
-    font-size: clamp(1.35rem, 2.5vw, 2.25rem);
+    font-size: clamp(1.35rem, 2.5vw, 2.5rem);
     line-height: 1.2;
     margin: 10px 0;
 }
@@ -128,8 +123,10 @@
 #circle {
     width: min(210px, 65vw);
     aspect-ratio: 1;
-    display: grid;
-    place-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     border-radius: 50%;
     background: var(--blue);
     font-size: 1.4rem;
@@ -299,3 +296,36 @@
     outline: 3px solid var(--brown);
     outline-offset: 4px;
 }
+
+/* Mockup Interaction States */
+.moods svg {
+    width: 34px;
+    height: 34px;
+}
+.moods strong, #breath-phase, #complete-message, #mood-message strong {
+    font-family: var(--heading-font);
+    font-weight: 600;
+    font-size: 20px;
+}
+#mood-message.selected {
+    border-style: solid;
+    gap: 6px;
+}
+#breath-count {
+    font-size: 16px;
+    font-weight: 400;
+}
+#complete-message {
+    margin-top: 16px;
+}
+.controls button:not(:disabled):hover, #reset:hover {
+    background: var(--beige);
+    color: var(--brown);
+}
+@media (max-width: 600px) {
+    .check-in h1 { font-size: 44px; }
+    .check-in h2 { font-size: 28px; }
+    #circle { background: var(--cream); }
+    .moods button { min-height: 166px; }
+}
+
