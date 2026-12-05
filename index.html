@@ -8,20 +8,23 @@
     <title>Grey Season | Guide</title>
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/guide.css">
+    <link rel="icon" type="image/png" href="assets/images/Favicon-logo.png">
     <script src="js/global.js" defer></script>
     <script src="js/guide.js" defer></script>
+
 </head>
 
 <body class="guide-page">
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="guide-header">
-        <div class="guide-container guide-header-inner">
-            <a class="guide-logo" href="index.html" aria-label="Grey Season home">LOGO</a>
-            <nav class="guide-nav" aria-label="Main navigation">
-                <a href="index.html" aria-current="page">Guide</a>
-                <a href="check-in.html">Check-in</a>
-            </nav>
-        </div>
+    <header class="site-header">
+        <a href="index.html" aria-label="Grey Season home">
+            <img src="assets/images/Primary_logo.png" alt="Grey Season">
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Guide</a>
+            <a href="check-in.html">Check-in</a>
+        </nav>
     </header>
     <main id="main-content">
         <section class="guide-section guide-hero" aria-labelledby="hero-title">
@@ -32,8 +35,9 @@
                     <p>Simple tips, rainy day ideas and small self-care tools to get through Vancouver's winter.</p>
                     <a class="guide-button guide-cta" href="check-in.html">Check in today</a>
                 </div>
-                <!-- Replace this placeholder with the approved hero image. -->
-                <div class="guide-placeholder guide-hero-image" aria-hidden="true">Hero image</div>
+
+                <img class="guide-hero-image" src="assets/images/hero_image.jpg"
+                    alt="A peaceful moment during Vancouver's rainy season">
             </div>
         </section>
         <section class="guide-section guide-muted" aria-labelledby="about-title">
@@ -46,35 +50,93 @@
                         light, movement and connection may help.</p>
                 </div>
                 <figure class="guide-video">
-                    <!-- Add the approved video with controls, muted, playsinline and captions if needed. -->
-                    <div class="guide-placeholder guide-video-frame" aria-hidden="true">VIDEO 16:9 (play / pause,
-                        captions)</div>
-                    <figcaption>Short rain / city video, muted by default.</figcaption>
+
+                    <video controls muted playsinline preload="metadata">
+                        <source src="assets/videos/rainy-day.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <figcaption>
+                        A quiet moment on a rainy day.
+                    </figcaption>
                 </figure>
-            </div>
         </section>
         <section class="guide-section" aria-labelledby="kit-title">
             <div class="guide-container">
                 <p class="guide-eyebrow">Daily Light Kit</p>
                 <h2 id="kit-title">Four small things for grey days</h2>
                 <p class="guide-intro">Easy habits you can try today.</p>
+
                 <div class="guide-kit-grid">
-                    <article class="guide-kit-card"><span class="guide-icon-placeholder" aria-hidden="true"></span>
+
+                    <!-- Light -->
+                    <article class="guide-kit-card">
+                        <span class="guide-kit-icon" aria-hidden="true">
+
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+
+                                <circle cx="12" cy="12" r="4" />
+
+                                <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2" />
+
+                            </svg>
+                        </span>
+
                         <h3>Light</h3>
                         <p>Get some daylight before noon.</p>
                     </article>
-                    <article class="guide-kit-card"><span class="guide-icon-placeholder" aria-hidden="true"></span>
+
+                    <!-- Move -->
+                    <article class="guide-kit-card">
+                        <span class="guide-kit-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"
+                                stroke-linecap="round" stroke-linejoin="round">
+
+                                <circle cx="13" cy="3.5" r="2" />
+
+                                <path
+                                    d="M10 7l-5 3v5h2v-4l3-1-1 6-3 6h2.5l4-6 3.5 6h2.5l-4.5-8 1-4 2 2h4v-2h-3l-3-3z" />
+
+                            </svg>
+                        </span>
+
                         <h3>Move</h3>
                         <p>Take a short walk, even on a rainy day if conditions are safe.</p>
                     </article>
-                    <article class="guide-kit-card"><span class="guide-icon-placeholder" aria-hidden="true"></span>
+                    <!-- Connect -->
+                    <article class="guide-kit-card">
+                        <span class="guide-kit-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+
+                                <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H9l-5 2 1.5-5A8.5 8.5 0 1 1 21 11.5Z" />
+
+                                <circle cx="8" cy="11" r=".6" />
+                                <circle cx="12" cy="11" r=".6" />
+                                <circle cx="16" cy="11" r=".6" />
+
+                            </svg>
+                        </span>
+
                         <h3>Connect</h3>
                         <p>Text a friend or grab a coffee together.</p>
                     </article>
-                    <article class="guide-kit-card"><span class="guide-icon-placeholder" aria-hidden="true"></span>
+
+                    <!-- Rest -->
+                    <article class="guide-kit-card">
+                        <span class="guide-kit-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+
+                                <path d="M20.9 13.3A9 9 0 1 1 10.7 3.1a7 7 0 0 0 10.2 10.2Z" />
+
+                            </svg>
+                        </span>
+
                         <h3>Rest</h3>
                         <p>Keep a steady bedtime, even on weekends.</p>
                     </article>
+
                 </div>
             </div>
         </section>
@@ -94,74 +156,48 @@
                 <p id="activity-status" class="guide-sr-only" role="status"></p>
                 <div class="guide-activity-grid" id="activity-grid">
                     <article class="guide-activity-card" data-category="indoor">
-                        <img
-                            class="guide-activity-image"
-                            src="assets/images/central_library.jpg"
-                            alt="Interior of Vancouver Central Library"
-                            width="800"
-                            height="400"
-                            loading="lazy"
-                        >
+                        <img class="guide-activity-image" src="assets/images/central_library.jpg"
+                            alt="Interior of Vancouver Central Library" width="800" height="400" loading="lazy">
                         <div class="guide-activity-copy"><span class="guide-category">Indoor</span>
                             <h3>Central Library</h3>
                             <p>Find a quiet corner to read, study or simply unwind.</p>
                         </div>
                     </article>
                     <article class="guide-activity-card" data-category="indoor">
-                        <img
-                            class="guide-activity-image"
-                            src="assets/images/Vancouver_aquarium.jpg"
-                            alt="Vancouver Aquarium"
-                            loading="lazy"
-                        >   
+                        <img class="guide-activity-image" src="assets/images/Vancouver_aquarium.jpg"
+                            alt="Vancouver Aquarium" loading="lazy">
                         <div class="guide-activity-copy"><span class="guide-category">Indoor</span>
                             <h3>Vancouver Aquarium</h3>
                             <p>Explore underwater life away from the rain.</p>
                         </div>
                     </article>
                     <article class="guide-activity-card" data-category="indoor">
-                         <img
-                            class="guide-activity-image"
-                            src="assets/images/granvile _island_market.jpg"
-                            alt="Granville Island Public Market"
-                            loading="lazy"
-                        >     
+                        <img class="guide-activity-image" src="assets/images/granvile _island_market.jpg"
+                            alt="Granville Island Public Market" loading="lazy">
                         <div class="guide-activity-copy"><span class="guide-category">Indoor</span>
                             <h3>Granville Island Market</h3>
                             <p>Browse the market and enjoy a warm snack.</p>
                         </div>
                     </article>
                     <article class="guide-activity-card" data-category="outdoor">
-                        <img
-                            class="guide-activity-image"
-                            src="assets/images/Stanley_park.jpg"
-                            alt="Queen Elizabeth Park"
-                            loading="lazy"
-                        >                        
+                        <img class="guide-activity-image" src="assets/images/Stanley_park.jpg"
+                            alt="Queen Elizabeth Park" loading="lazy">
                         <div class="guide-activity-copy"><span class="guide-category">Outdoor</span>
                             <h3>Stanley Park Seawall</h3>
                             <p>Enjoy a waterfront walk when conditions are safe.</p>
                         </div>
                     </article>
                     <article class="guide-activity-card" data-category="outdoor">
-                        <img
-                            class="guide-activity-image"
-                            src="assets/images/Queen_elizabeth.jpg"
-                            alt="Queen Elizabeth Park"
-                            loading="lazy"
-                        >  
-                         <div class="guide-activity-copy"><span class="guide-category">Outdoor</span>
+                        <img class="guide-activity-image" src="assets/images/Queen_elizabeth.jpg"
+                            alt="Queen Elizabeth Park" loading="lazy">
+                        <div class="guide-activity-copy"><span class="guide-category">Outdoor</span>
                             <h3>Queen Elizabeth Park</h3>
                             <p>Explore the gardens and take in the views.</p>
                         </div>
                     </article>
                     <article class="guide-activity-card" data-category="outdoor">
-                        <img
-                            class="guide-activity-image"
-                            src="assets/images/Lynn_canyon_.jpg"
-                            alt="Lynn Canyon"
-                            loading="lazy"
-                        >                             
+                        <img class="guide-activity-image" src="assets/images/Lynn_canyon_.jpg" alt="Lynn Canyon"
+                            loading="lazy">
                         <div class="guide-activity-copy"><span class="guide-category">Outdoor</span>
                             <h3>Lynn Canyon</h3>
                             <p>Enjoy forest scenery when trails and weather are safe.</p>
@@ -216,13 +252,17 @@
             </div>
         </section>
     </main>
-    <footer class="guide-footer">
-        <div class="guide-container guide-footer-inner">
-            <a class="guide-logo guide-footer-logo" href="index.html" aria-label="Grey Season home">FOOTER LOGO</a>
-            <nav class="guide-nav" aria-label="Footer navigation"><a href="index.html">Guide</a><a
-                    href="check-in.html">Check-in</a></nav>
-            <p>Grey Season | BCIT QA Term Project</p>
-        </div>
+    <footer class="site-footer">
+        <a href="index.html" aria-label="Grey Season home">
+            <img src="assets/images/Footer_logo.png" alt="Grey Season">
+        </a>
+
+        <nav aria-label="Footer navigation">
+            <a href="index.html" aria-current="page">Guide</a>
+            <a href="check-in.html">Check-in</a>
+        </nav>
+
+        <p>Grey Season | BCIT QA Term Project</p>
     </footer>
 </body>
 
