@@ -1,0 +1,47 @@
+name: Deploy Grey Season to Staging
+
+on:
+  push:
+    branches:
+      - staging
+
+permissions:
+  contents: read
+
+concurrency:
+  group: grey-season-staging
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy Staging Website
+    runs-on: ubuntu-latest
+
+    steps:
+      # Get the latest project files
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      # Deploy website files to HostPapa
+      - name: Deploy to HostPapa
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.STAGING_FTP_SERVER }}
+          username: ${{ secrets.STAGING_FTP_USERNAME }}
+          password: ${{ secrets.STAGING_FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          security: strict
+          local-dir: ./
+          server-dir: /
+          dangerous-clean-slate: false
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
+            **/.DS_Store
+            **/.htaccess
+            **/.htpasswd
+            **/robots.txt
+            **/README.md
+            **/.env*
