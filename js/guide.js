@@ -28,3 +28,23 @@ if (activityFilters) {
         });
     });
 }
+
+// Respect the user's reduced motion preference.
+const guideVideo = document.querySelector('.guide-video video');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+if (guideVideo) {
+    function updateVideoPlayback() {
+        if (reducedMotion.matches) {
+            guideVideo.pause();
+        } else {
+            guideVideo.play().catch(() => {
+            // Users can play the video manually if autoplay is blocked.
+            });
+        }
+    }
+
+    updateVideoPlayback();
+
+    reducedMotion.addEventListener('change', updateVideoPlayback);
+}
