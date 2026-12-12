@@ -129,6 +129,7 @@
     justify-content: center;
     border-radius: 50%;
     background: var(--blue);
+    border: 2px solid var(--brown);
     font-size: 1.4rem;
     font-weight: bold;
     transform: scale(1);
@@ -159,6 +160,12 @@
 #start {
     background: var(--brown);
     color: var(--cream);
+}
+
+/* Hover feedback for the enabled Start button */
+#start:not(:disabled):hover {
+    background: var(--beige);
+    color: var(--brown);
 }
 
 /* Daily Checklist */
@@ -241,6 +248,9 @@
     .check-in .breathing {
         background: var(--blue);
         text-align: left;
+    }
+    #circle {
+    background: var(--cream);
     }
     .check-in .timing {
         text-align: center;
@@ -325,7 +335,6 @@
 @media (max-width: 600px) {
     .check-in h1 { font-size: 44px; }
     .check-in h2 { font-size: 28px; }
-    #circle { background: var(--cream); }
     .moods button { min-height: 166px; }
 }
 
