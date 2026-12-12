@@ -161,6 +161,12 @@
     color: var(--cream);
 }
 
+/* Hover feedback for the enabled Start button */
+#start:not(:disabled):hover {
+    background: var(--beige);
+    color: var(--brown);
+}
+
 /* Daily Checklist */
 #progress-label {
     display: block;
