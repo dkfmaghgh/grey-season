@@ -1,44 +1,293 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A little light for Vancouver's grey days.">
+    <meta name="description" content="Simple wellness tips and rainy-day activities for Vancouver's grey season.">
     <title>Grey Season | Guide</title>
-    <link rel="icon" type="image/png" href="assets/images/Favicon-logo.png">
-
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/guide.css">
-
+    <link rel="icon" type="image/png" href="assets/images/Favicon-logo.png">
     <script src="js/global.js" defer></script>
     <script src="js/guide.js" defer></script>
+
 </head>
-<body>
+
+<body class="guide-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
         <a href="index.html" aria-label="Grey Season home">
             <img src="assets/images/Primary_logo.png" alt="Grey Season">
         </a>
+
         <nav aria-label="Main navigation">
             <a href="index.html" aria-current="page">Guide</a>
             <a href="check-in.html">Check-in</a>
         </nav>
     </header>
+    <main id="main-content">
+        <section class="guide-section guide-hero" aria-labelledby="hero-title">
+            <div class="guide-container guide-split">
+                <div class="guide-hero-copy">
+                    <h1 id="hero-title">Grey Season</h1>
+                    <p class="guide-tagline">a little light for the grey days.</p>
+                    <p>Simple tips, rainy day ideas and small self-care tools to get through Vancouver's winter.</p>
+                    <a class="guide-button guide-cta" href="check-in.html">Check in today</a>
+                </div>
 
-    <main>
-        <h1>Grey Season</h1>
-        <p>A little light for the grey days.</p>
-        <p>Guide page — Coming soon.</p>
+                <img class="guide-hero-image" src="assets/images/hero_image.jpg"
+                    alt="Gastown Steam Clock on a rainy day in Vancouver">
+            </div>
+        </section>
+        <section class="guide-section guide-muted" aria-labelledby="about-title">
+            <div class="guide-container guide-split">
+                <div>
+                    <p class="guide-eyebrow">About</p>
+                    <h2 id="about-title">What is grey season?</h2>
+                    <p>Vancouver's winter months often bring shorter days, cloudy skies and plenty of rain. Less
+                        daylight and changes in our daily routines can affect how some of us feel. Small moments of
+                        light, movement and connection may help.</p>
+                </div>
+                <figure class="guide-video">
+                    <video loop muted playsinline controls preload="metadata">
+                        <source src="assets/videos/rainy-day.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <figcaption>
+                        A quiet moment on a rainy day.
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+        <section class="guide-section" aria-labelledby="kit-title">
+            <div class="guide-container">
+                <p class="guide-eyebrow">Daily Light Kit</p>
+                <h2 id="kit-title">Four small things for grey days</h2>
+                <p class="guide-intro">Easy habits you can try today.</p>
+
+                <div class="guide-kit-grid">
+
+                    <!-- Light -->
+                    <article class="guide-kit-card">
+                        <span class="guide-kit-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="4" />
+                                <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2" />
+
+                            </svg>
+                        </span>
+
+                        <h3>Light</h3>
+                        <p>Get some daylight before noon.</p>
+                    </article>
+
+                    <!-- Move -->
+                    <article class="guide-kit-card">
+                        <span class="guide-kit-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="13" cy="3.5" r="2" />
+                                <path
+                                    d="M10 7l-5 3v5h2v-4l3-1-1 6-3 6h2.5l4-6 3.5 6h2.5l-4.5-8 1-4 2 2h4v-2h-3l-3-3z" />
+                            </svg>
+                        </span>
+
+                        <h3>Move</h3>
+                        <p>Take a short walk, even on a rainy day if conditions are safe.</p>
+                    </article>
+                    <!-- Connect -->
+                    <article class="guide-kit-card">
+                        <span class="guide-kit-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H9l-5 2 1.5-5A8.5 8.5 0 1 1 21 11.5Z" />
+                                <circle cx="8" cy="11" r=".6" />
+                                <circle cx="12" cy="11" r=".6" />
+                                <circle cx="16" cy="11" r=".6" />
+                            </svg>
+                        </span>
+
+                        <h3>Connect</h3>
+                        <p>Text a friend or grab a coffee together.</p>
+                    </article>
+
+                    <!-- Rest -->
+                    <article class="guide-kit-card">
+                        <span class="guide-kit-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20.9 13.3A9 9 0 1 1 10.7 3.1a7 7 0 0 0 10.2 10.2Z" />
+                            </svg>
+                        </span>
+                        <h3>Rest</h3>
+                        <p>Keep a steady bedtime, even on weekends.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+        <section class="guide-section guide-muted" aria-labelledby="activities-title">
+            <div class="guide-container">
+                <p class="guide-eyebrow">Rainy Day Activities</p>
+                <h2 id="activities-title">Things to do in Vancouver</h2>
+                <p class="guide-intro">Filter by indoor or outdoor.</p>
+                <div class="guide-filters" role="group" aria-label="Filter activities" hidden>
+                    <button type="button" data-filter="all" aria-pressed="true"
+                        aria-controls="activity-grid">All</button>
+                    <button type="button" data-filter="indoor" aria-pressed="false"
+                        aria-controls="activity-grid">Indoor</button>
+                    <button type="button" data-filter="outdoor" aria-pressed="false"
+                        aria-controls="activity-grid">Outdoor</button>
+                </div>
+                <p id="activity-status" class="guide-sr-only" role="status"></p>
+                <div class="guide-activity-grid" id="activity-grid">
+                    <article class="guide-activity-card" data-category="indoor">
+                        <img class="guide-activity-image" src="assets/images/central_library.jpg"
+                            alt="Interior of Vancouver Central Library" width="800" height="400" loading="lazy">
+                        <div class="guide-activity-copy"><span class="guide-category">Indoor</span>
+                            <h3>Central Library</h3>
+                            <p>Find a quiet corner to read, study or simply unwind.</p>
+                        </div>
+                    </article>
+                    <article class="guide-activity-card" data-category="indoor">
+                        <img class="guide-activity-image" src="assets/images/Vancouver_aquarium.jpg"
+                            alt="Vancouver Aquarium" loading="lazy">
+                        <div class="guide-activity-copy"><span class="guide-category">Indoor</span>
+                            <h3>Vancouver Aquarium</h3>
+                            <p>Explore underwater life away from the rain.</p>
+                        </div>
+                    </article>
+                    <article class="guide-activity-card" data-category="indoor">
+                        <img class="guide-activity-image" src="assets/images/granvile _island_market.jpg"
+                            alt="Granville Island Public Market" loading="lazy">
+                        <div class="guide-activity-copy"><span class="guide-category">Indoor</span>
+                            <h3>Granville Island Market</h3>
+                            <p>Browse the market and enjoy a warm snack.</p>
+                        </div>
+                    </article>
+                    <article class="guide-activity-card" data-category="outdoor">
+                        <img class="guide-activity-image" src="assets/images/Stanley_park.jpg"
+                            alt="Stanley Park Seawall" loading="lazy">
+                        <div class="guide-activity-copy"><span class="guide-category">Outdoor</span>
+                            <h3>Stanley Park Seawall</h3>
+                            <p>Enjoy a waterfront walk when conditions are safe.</p>
+                        </div>
+                    </article>
+                    <article class="guide-activity-card" data-category="outdoor">
+                        <img class="guide-activity-image" src="assets/images/Queen_elizabeth.jpg"
+                            alt="Queen Elizabeth Park" loading="lazy">
+                        <div class="guide-activity-copy"><span class="guide-category">Outdoor</span>
+                            <h3>Queen Elizabeth Park</h3>
+                            <p>Explore the gardens and take in the views.</p>
+                        </div>
+                    </article>
+                    <article class="guide-activity-card" data-category="outdoor">
+                        <img class="guide-activity-image" src="assets/images/Lynn_canyon_.jpg" alt="Lynn Canyon"
+                            loading="lazy">
+                        <div class="guide-activity-copy"><span class="guide-category">Outdoor</span>
+                            <h3>Lynn Canyon</h3>
+                            <p>Enjoy forest scenery when trails and weather are safe.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="guide-section" aria-labelledby="resources-title">
+            <div class="guide-container">
+                <p class="guide-eyebrow">Resources</p>
+                <h2 id="resources-title">Need a little more support?</h2>
+
+                <ul class="guide-resources">
+
+                    <!-- Campus wellness services -->
+                    <li>
+                        <div>
+                            <h3>Campus wellness services</h3>
+                            <p>Explore student wellness and counselling support at BCIT.</p>
+                        </div>
+
+                        <a class="guide-resource-link" href="https://www.bcit.ca/counselling/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit BCIT Counselling (opens in a new tab)">
+                            <span class="guide-visit-text">Visit</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17L17 7M7 7h10v10" />
+                            </svg> </a>
+                    </li>
+
+                    <!-- Community support line -->
+                    <li>
+                        <div>
+                            <h3>Community support line</h3>
+                            <p>Connect with 24-hour mental health support in BC.</p>
+                        </div>
+
+                        <a class="guide-resource-link" href="https://www.crisiscentre.bc.ca/get-support/crisis-lines/"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="Visit Crisis Centre BC (opens in a new tab)">
+                            <span class="guide-visit-text">Visit</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17L17 7M7 7h10v10" />
+                            </svg>
+                        </a>
+                    </li>
+
+                    <!-- Light therapy information -->
+                    <li>
+                        <div>
+                            <h3>Light therapy info</h3>
+                            <p>Learn about light therapy, its benefits and precautions.</p>
+                        </div>
+
+                        <a class="guide-resource-link"
+                            href="https://www.healthlinkbc.ca/healthwise/seasonal-affective-disorder-using-light-therapy"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="Visit HealthLink BC light therapy information (opens in a new tab)">
+                            <span class="guide-visit-text">Visit</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17L17 7M7 7h10v10" />
+                            </svg>
+                        </a>
+                    </li>
+
+                    <!-- Local rainy day events -->
+                    <li>
+                        <div>
+                            <h3>Local rainy day events</h3>
+                            <p>Discover local events and community activities in Vancouver.</p>
+                        </div>
+
+                        <a class="guide-resource-link" href="https://vancouver.ca/news-calendar/calendar-of-events.aspx"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="Visit Vancouver events calendar (opens in a new tab)">
+                            <span class="guide-visit-text">Visit</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 17L17 7M7 7h10v10" />
+                            </svg>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </section>
     </main>
-
     <footer class="site-footer">
         <a href="index.html" aria-label="Grey Season home">
             <img src="assets/images/Footer_logo.png" alt="Grey Season">
         </a>
+
         <nav aria-label="Footer navigation">
             <a href="index.html" aria-current="page">Guide</a>
             <a href="check-in.html">Check-in</a>
         </nav>
+
         <p>Grey Season | BCIT QA Term Project</p>
     </footer>
 </body>
+
 </html>
