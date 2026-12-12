@@ -1,0 +1,47 @@
+name: Deploy Grey Season to Production
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: grey-season-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy Production Website
+    runs-on: ubuntu-latest
+
+    steps:
+      # Get the latest production files
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      # Deploy the production website to HostPapa
+      - name: Deploy to HostPapa
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.PRODUCTION_FTP_SERVER }}
+          username: ${{ secrets.PRODUCTION_FTP_USERNAME }}
+          password: ${{ secrets.PRODUCTION_FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          security: strict
+          local-dir: ./
+          server-dir: /
+          dangerous-clean-slate: false
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
+            **/.DS_Store
+            **/.htaccess
+            **/.htpasswd
+            **/robots.txt
+            **/README.md
+            **/.env*
